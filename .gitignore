@@ -1,0 +1,121 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Cython debug symbols
+cython_debug/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Static type checkers
+mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+pyrightcache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+conda-bld/
+
+# Packaging / PDM / Poetry / Hatch / Rye
+.pdm-build/
+.pdm-python/
+.pdm.toml
+.python-version
+.ruff_cache/
+
+# Django/Flask/SQL databases
+*.sqlite3
+*.db
+
+# Logs
+*.log
+logs/
+
+# Editors/IDEs
+.vscode/
+.idea/
+.ropeproject
+.spyderproject
+.spyproject
+
+# MkDocs
+/site
+
+# PyBuilder
+target/
+
+# dotenv
+*.env.*
+
+# Local cache
+__pypackages__/
+
+# OS files
+.DS_Store
+Thumbs.db
